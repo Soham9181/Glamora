@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glamora — Login</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  padding: 40px;
+  width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 30px 50px rgba(0,0,0,0.4);
+}
+
+.login-logo {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size:28px;
+  font-weight:700;
+  letter-spacing:1px;
+  color:#ff4fd8;
+}
+
+.login-logo h1 {
+  font-size: 34px;
+  /* background: linear-gradient(90deg, #ff9a9e, #fad0c4); */
+  /* -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; */
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  margin-bottom: 20px;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.login-form input::placeholder {
+  color: #bbb;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.login-extra {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-extra a {
+  color: #ff9a9e;
+  text-decoration: none;
+}
+
+.login-extra a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .login-container {
+    width: 90%;
+    padding: 35px;
+  }
+
+  .login-logo h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 25px;
+    border-radius: 16px;
+  }
+
+  .login-logo h1 {
+    font-size: 26px;
+  }
+
+  .login-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .login-extra {
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-container">
+  <div class="login-logo">
+    <h1>Glamora</h1>
+  </div>
+
+  <form class="login-form">
+    <label>Email</label>
+    <input type="email" placeholder="Enter your email">
+
+    <label>Password</label>
+    <input type="password" placeholder="Enter your password">
+    <a href="xm.html">
+    <button class="login-btn">Login</button>
+    </a>
+  </form>
+
+  <div class="login-extra">
+    <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+    <p><a href="#">Forgot Password?</a></p>
+  </div>
+</div>
+
+</body>
+</html>

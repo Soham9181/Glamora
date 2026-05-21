@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Glamora — Sign Up</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+}
+
+.signup-container{
+  background: rgba(255,255,255,0.08);
+  padding:40px;
+  border-radius:20px;
+  width:100%;
+  max-width:400px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+  text-align:center;
+}
+
+.signup-container h2{
+  color:#ff4fd8;
+  margin-bottom:10px;
+}
+
+.signup-container p{
+  color:#ccc;
+  margin-bottom:25px;
+  font-size:14px;
+}
+
+.input-box{
+  margin-bottom:15px;
+  text-align:left;
+}
+
+.input-box label{
+  font-size:14px;
+  color:#ddd;
+}
+
+.input-box input{
+  width:100%;
+  padding:12px;
+  margin-top:5px;
+  border:none;
+  border-radius:8px;
+  outline:none;
+  background:rgba(255,255,255,0.15);
+  color:#fff;
+}
+
+.input-box input::placeholder{
+  color:#ccc;
+}
+
+.signup-btn{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:25px;
+  background:#ff4fd8;
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:15px;
+  transition:0.3s;
+}
+
+.signup-btn:hover{
+  background:#ff2fc9;
+  transform:scale(1.05);
+}
+
+.divider{
+  margin:20px 0;
+  color:#aaa;
+  font-size:13px;
+}
+
+.login-link{
+  font-size:14px;
+  color:#ccc;
+}
+
+.login-link a{
+  color:#ff4fd8;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.login-link a:hover{
+  text-decoration:underline;
+}
+</style>
+</head>
+
+<body>
+
+<div class="signup-container">
+  <h2>Join Glamora ✨</h2>
+  <p>Create your account and start shining</p>
+
+  <form>
+    <div class="input-box">
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your name" required>
+    </div>
+
+    <div class="input-box">
+      <label>Username</label>
+      <input type="text" placeholder="@yourname" required>
+    </div>
+
+    <div class="input-box">
+      <label>Email</label>
+      <input type="email" placeholder="example@gmail.com" required>
+    </div>
+
+    <div class="input-box">
+      <label>Password</label>
+      <input type="password" placeholder="Create password" required>
+    </div>
+
+    <div class="input-box">
+      <label>Confirm Password</label>
+      <input type="password" placeholder="Confirm password" required>
+    </div>
+
+    <button class="signup-btn" a href="login_page.html">Sign Up</button>
+  </form>
+
+  <div class="divider">Already have an account?</div>
+
+  <div class="login-link">
+    <a href="login_page.html">Login to Glamora</a>
+  </div>
+</div>
+
+</body>
+</html>
